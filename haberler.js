@@ -13,9 +13,10 @@ const haberler = [
   }
 ];
 {
-  baslik: "SOMESTR",
-  kategori: "Eğitim",
-  tarih: "19 Aralık 2026",
-  icerik: "Okulların 22 ocak 2027'de Somestr tatiline girmesi okulların 8 Şubat 2027 de açılması bekleniyor..",
-  kaynak: ""
-  
+   baslik: "SOMESTR",
+   kategori: "Eğitim",
+   tarih: "19 Aralık 2026",
+   icerik: "Okulların 22 ocak 2027'de Somestr tatiline girmesi okulların 8 Şubat 2027 de açılması bekleniyor..",
+   kaynak: ""
+ }
+];
