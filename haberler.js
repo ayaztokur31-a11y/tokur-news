@@ -8,7 +8,7 @@ const haberler = [
     kategori: "Dünya",
     tarih: "19 Aralık 2026",
     fotograf: "",
-    icerik: "TOKUR AJANS haber sitesi yayına hazır, buradan heberlere bakabilirsiniz..",
+    icerik: "TOKUR AJANS haber sitesi yayına hazır, buradan heberlere bakabilirsiniz ve bildirim alabilirsiniz..",
     kaynak: ""
   }
 ];
