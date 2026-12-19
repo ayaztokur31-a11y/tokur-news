@@ -1,0 +1,4 @@
+const alan=document.getElementById("haberler");
+const guvenli=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sirali=[...haberler].reverse();
+alan.innerHTML=sirali.map(h=>`<article class="card">${h.fotograf?`<img src="${guvenli(h.fotograf)}" alt="">`:""}<div class="icerik"><span>${guvenli(h.kategori)} · ${guvenli(h.tarih)}</span><h3>${guvenli(h.baslik)}</h3><p>${guvenli(h.icerik).replace(/\n/g,"<br>")}</p>${h.kaynak?`<a href="${guvenli(h.kaynak)}" target="_blank" rel="noopener">Kaynağı oku</a>`:""}</div></article>`).join("") || "<p>Henüz haber eklenmedi.</p>";
