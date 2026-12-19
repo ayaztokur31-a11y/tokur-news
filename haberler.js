@@ -4,7 +4,7 @@
 // Fotoğraf ve haber kullanma iznin olduğundan emin ol; kaynak bağlantısı ekle.
 const haberler = [
   {
-    baslik: "TOKUR AJANS yayında",
+    baslik: "TOKUR AJANS geldi.",
     kategori: "Dünya",
     tarih: "19 Aralık 2026",
     fotograf: "",
