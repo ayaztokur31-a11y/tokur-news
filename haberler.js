@@ -5,7 +5,7 @@
 const haberler = [
   {
     baslik: "TOKUR AJANS yayında",
-    kategori: "Eğitim",
+    kategori: "Dünya",
     tarih: "19 Aralık 2026",
     fotograf: "",
     icerik: "yarıyıl tatili'nin 22 ocak 2027'de başlayıp 8 ocak'ta bitmesi planlanıyor..",
