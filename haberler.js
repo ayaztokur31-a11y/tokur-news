@@ -12,4 +12,14 @@ const haberler = [
     kaynak: ""
   }
 ];
+{
+    baslik: "TOKUR AJANS yayında",
+    kategori: "Dünya",
+    tarih: "20 A,ralık 2026",
+    fotograf: "",
+    icerik: "avrupa birliği'nde made ın eu isimli bir süreç başlatıldı ve türkiye bu süreçin içine alınmadı ",
+    kaynak: ""
+  }
+];
 
+    
